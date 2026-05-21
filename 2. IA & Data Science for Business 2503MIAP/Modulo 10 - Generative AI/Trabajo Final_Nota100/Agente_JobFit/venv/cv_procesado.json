@@ -1,0 +1,63 @@
+{
+    "experiencia": [
+        {
+            "rol": "Performance Enginner",
+            "fechas": "05/2018 – 12/2024",
+            "logros": [
+                "Implementation of different types of software and hardware tests according to client requirements.",
+                "Efficient fulfillment of assigned tasks. Being recognized as one of the best workers in most of 5 occasions on different stages.",
+                "Customer service and attention. It can be directly or indirectly",
+                "Development of projects and programs. Which has meant a 300% improvement in productivity.",
+                "Task and deadline management."
+            ]
+        },
+        {
+            "rol": "Lab Technician",
+            "fechas": "11/2018 - 05/2019",
+            "logros": [
+                "Comprehensive management of machinery in production processes.",
+                "Operation and calibration of laboratory instruments and equipment.",
+                "Teams: HDMx, OLB and PPV."
+            ]
+        },
+        {
+            "rol": "Test Designer using the UVM methodology with double agent",
+            "fechas": "01/2018 - 07/2018",
+            "logros": [
+                "Execution of tests on an ARM5 architecture ALU using SystemVerilog.",
+                "Teamwork to facilitate the achievement of objectives."
+            ]
+        }
+    ],
+    "educacion": [
+        {
+            "titulo": "Bachellor : Electronic Engineering",
+            "institucion": "Technological of Costa Rica, Cartago",
+            "fechas": "01/2012 - 07/2018"
+        },
+        {
+            "titulo": "Diploma Complete and Bachelor in Progress : Software Engineer",
+            "institucion": "UNED, Heredia",
+            "fechas": "04/2021 - En curso"
+        }
+    ],
+    "skills": [
+        "Teamwork",
+        "Ability to learn",
+        "Responsibility at work",
+        "Punctuality and commitment",
+        "Good customer service",
+        "Organized person",
+        "Problem solving",
+        "Troubleshooting",
+        "Proactive person",
+        "Great work capacity",
+        "C++ in technological applications.",
+        "C# with database access",
+        "Python in Terminal and UI.",
+        "Java using UI.",
+        "SQL Database",
+        "Basics of Networking"
+    ],
+    "proyectos": []
+}

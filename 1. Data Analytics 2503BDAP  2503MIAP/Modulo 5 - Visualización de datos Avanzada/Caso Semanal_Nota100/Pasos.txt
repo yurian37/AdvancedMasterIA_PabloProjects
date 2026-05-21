@@ -1,0 +1,36 @@
+1. Blank Project, voy a la vista de modelado e import el excel
+2. Ya la primera fila estaba configurada, por lo que solo se reviso. Si no estuviese es ir a Transform Data, ve a Home, en la sección Transform y se pone First Row as Headers. Se  aplica y listo.
+3. Hay mismo en Transform a la primera columna "Identificador" se selecciona en Home, sección Transform y Data Type: Whole Number, hacemos lo mismo "Fecha Operación" y se deja en Date/Time.
+4. Vista de Tabla, se selecciona la tabla y en Table Tools New Columns y se escribe:
+
+Rng Precios = 
+if(car_evaluation[Rango de precio] = "vhigh", "Mas de 50.000 €",
+if(car_evaluation[Rango de precio] = "high", "Entre 30000 € y 49.999 €",
+IF(car_evaluation[Rango de precio] = "med", "Entre 15.000 € y 29.999 €",
+ "Menos de 14.999 €")))
+
+5. Selecciona columna "Rng. Precios", en Transform Data pestaña Transform en Any Column Sección y en Data Type Text
+
+6. Vamos a Transform Data, se selecciona la columna "Tamaño Maletero" y se va a Transform, en la sección Text Column busca la opción Format y pones Uppercase
+
+7. En Transform Data, en Transform sección Text Column opción Extract, se selecciona First Characters se pone 1 y aceptamos, cambio listo.
+
+8. En la vista de Tabla, le quitamos el ojo a todas las columnas indicada, verificamos en la vista de informe.
+
+9. Transform Data, seleccionamos la columna "Tamaño Maletero" y vamos a Home, Sección Transform y Replace Values, para hacer los 3 cambios.
+Cerramos y aplicamos.
+
+10. Modelado de tabla, vamos a la tabla le da a "..." y rename al nombre que se indica.
+
+11. Vamos a vista informe, selecciona Modeling y crea nueva tabla, la cual estará vacia, donde se introduce la medida, seleccionando la table en Modeling se pone New Measure, la cual sera un conteo de filas de la tabla, la cual en Measure Tools se le pone con Format Whole Number.
+
+12. Ver Visualizaciones
+
+13. Ver Visualizaciones
+
+14. Las características mas comunes son:
+3 puertas
+Maleteros de Tamaño mediano
+Y rango de precios mediano
+
+En términos generales la moda esta entre la mediana, rendimiento esperado.

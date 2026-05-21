@@ -1,0 +1,26 @@
+{
+    "resumen_profesional": "Con más de 6 años de experiencia en roles como Performance Engineer y Lab Technician, he demostrado habilidades en implementación de pruebas, gestión de proyectos y atención al cliente. Estoy listo para aplicar mis habilidades en un papel de Analista de Sistema I.",
+    "experiencia": [
+        {
+            "rol": "Performance Enginner",
+            "fechas": "05/2018 – 12/2024",
+            "logros_destacados": [
+                "Implementation of different types of software and hardware tests according to client requirements.",
+                "Efficient fulfillment of assigned tasks."
+            ]
+        },
+        {
+            "rol": "Lab Technician",
+            "fechas": "11/2018 - 05/2019",
+            "logros_destacados": [
+                "Comprehensive management of machinery in production processes."
+            ]
+        }
+    ],
+    "skills_destacadas": [
+        "C++ in technological applications.",
+        "Python in Terminal and UI.",
+        "Java using UI.",
+        "SQL Database"
+    ]
+}
